@@ -42,6 +42,7 @@ options.
 ## Users
 
 [Mackenly Jones - @mackenlyjones](https://links.mackenly.com/)
+[Justin Faulkner - @JustinAFaulkner](https://links.jafaulkner.com/)
 
 <br>_Using one of our templates? Add your name and link!_
 
