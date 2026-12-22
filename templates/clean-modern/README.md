@@ -42,7 +42,7 @@ in the code.
 
     You get two options for the image display to the left of your button label. If useEmojiIcon is set to false the favicon from the page
     listed in the domain field will display. If it's set to true whatever emoji or text is contained in the emojiIcon field will be used
-    instead.
+    instead. If a favicon cannot be loaded, the button keeps its height and shows a link icon instead of the broken image and its alt text.
 
     Follow the syntax used in the template's default data.
 

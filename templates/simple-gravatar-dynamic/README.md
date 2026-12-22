@@ -30,7 +30,7 @@ This template is highly customizable. Changes can be made two ways. First, throu
 
 - Custom Links - You can hard code in links to appear after links brought in from Gravatar but before the email button. To do so add them into the object contained in customLinks.
 
-    You get two options for the image display to the left of your button label. If useEmojiIcon is set to false the favicon from the page listed in the domain field will display. If it's set to true whatever emoji or text is contained in the emojiIcon field will be used instead.
+    You get two options for the image display to the left of your button label. If useEmojiIcon is set to false the favicon from the page listed in the domain field will display. If it's set to true whatever emoji or text is contained in the emojiIcon field will be used instead. If a favicon cannot be loaded, the button keeps its height and shows a link icon instead of the broken image and its alt text.
 
     Follow the syntax used in the template's default data.
 
